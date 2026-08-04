@@ -80,7 +80,7 @@ def create_retriever(_vectorstore, k_value):
   retriever = _vectorstore.as_retriever(search_kwargs={"k": k_value})
   return retriever
 
-vectorstore = create_vector_db(chunk,embeddings)
+vectorstore = create_vector_db(chunks,embeddings)
 k_slider = st.sidebar.slider("Select Top k-Value", min_value =1, max_value =10)
 retriever = create_retriever(vectorstore,k_slider)
 
