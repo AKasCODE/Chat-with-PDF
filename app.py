@@ -12,6 +12,7 @@ import numpy as np
 import time
 from PIL import Image
 from dotenv import load_dotenv
+import os
 
 #==========================Step 2: API KEYS===================================
 st.set_page_config(page_title='Chat with PDF', layout='wide')
