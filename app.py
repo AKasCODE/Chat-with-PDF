@@ -29,7 +29,7 @@ else:
 uploaded_file= st.sidebar.file_uploader("Upload PDF File", type = ["pdf"])
 
 if uploaded_file:
-  with spinner("Reading PDF File"):
+  with st.spinner("Reading PDF File"):
     data = uploaded_file.read()
     st.sidebar.pdf(data)
 if uploaded_file is not None:
